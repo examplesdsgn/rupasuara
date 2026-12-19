@@ -1,0 +1,8 @@
+html {
+  scroll-behavior: smooth;
+}
+body {
+  background-color: #F8F7F4;
+  color: #18181B;
+  font-family: 'Plus Jakarta Sans', sans-serif;
+}
