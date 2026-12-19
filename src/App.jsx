@@ -86,8 +86,7 @@ export default function App() {
           Arsip Hidup Desain Visual Indonesia
         </p>
         <h1 className="font-serif text-4xl sm:text-5xl max-w-3xl leading-tight mb-4">
-          Menelusuri suara, identitas, dan pesan di balik karya cetak, jalanan, &
-          digital.
+          Sebuah arsip eksplorasi suara, identitas, dan pesan di balik medium cetak, jalanan, dan digital.
         </h1>
         <div className="flex flex-col sm:flex-row gap-3 max-w-2xl mt-6">
           <div className="relative flex-1">
